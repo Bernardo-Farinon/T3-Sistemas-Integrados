@@ -1,0 +1,1 @@
+/soft64/mentor/ferramentas/questa/2025.3/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 15876528 work.ps2_driver_tb -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt1 -id 1-e83935110129-69167859-6c37d-1fdd99 +__betafsm

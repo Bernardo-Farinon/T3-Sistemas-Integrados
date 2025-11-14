@@ -1,0 +1,84 @@
+# //  Questa Sim-64
+# //  Version 2025.3 linux_x86_64 Sep 15 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do sim.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vmap 2025.3 Lib Mapping Utility 2025.09 Sep 15 2025
+# vmap work work 
+# ** Note: (vmap-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vmap-223) The environment variable MTI_VCO_MODE will be deprecated in future releases. Please use QSIM_VCO_MODE instead.
+# Modifying modelsim.ini
+# QuestaSim-64 vcom 2025.3 Compiler 2025.09 Sep 15 2025
+# Start time: 21:31:20 on Nov 13,2025
+# vcom -reportprogress 300 -2008 ps2_driver_pkg.vhd 
+# ** Note: (vcom-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vcom-223) The environment variable MTI_VCO_MODE will be deprecated in future releases. Please use QSIM_VCO_MODE instead.
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling package ps2_driver_pkg
+# -- Compiling package body ps2_driver_pkg
+# -- Loading package ps2_driver_pkg
+# End time: 21:31:20 on Nov 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcom 2025.3 Compiler 2025.09 Sep 15 2025
+# Start time: 21:31:20 on Nov 13,2025
+# vcom -reportprogress 300 -2008 ps2_driver.vhd 
+# ** Note: (vcom-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vcom-223) The environment variable MTI_VCO_MODE will be deprecated in future releases. Please use QSIM_VCO_MODE instead.
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Loading package ps2_driver_pkg
+# -- Compiling entity ps2_driver
+# -- Compiling architecture Behavioral of ps2_driver
+# End time: 21:31:20 on Nov 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcom 2025.3 Compiler 2025.09 Sep 15 2025
+# Start time: 21:31:21 on Nov 13,2025
+# vcom -reportprogress 300 -2008 ps2_driver_tb.vhd 
+# ** Note: (vcom-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vcom-223) The environment variable MTI_VCO_MODE will be deprecated in future releases. Please use QSIM_VCO_MODE instead.
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity ps2_driver_tb
+# -- Compiling architecture Behavioral of ps2_driver_tb
+# -- Loading package ps2_driver_pkg
+# -- Loading entity ps2_driver
+# End time: 21:31:21 on Nov 13,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vsim-223) The environment variable MTI_VCO_MODE will be deprecated in future releases. Please use QSIM_VCO_MODE instead.
+# vsim -voptargs="+acc" work.ps2_driver_tb 
+# Start time: 21:31:21 on Nov 13,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vopt-223) The environment variable MTI_VCO_MODE will be deprecated in future releases. Please use QSIM_VCO_MODE instead.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.ps2_driver_pkg(body)
+# Loading work.ps2_driver_tb(behavioral)#1
+# Loading work.ps2_driver(behavioral)#1
+# Break key hit
+# Break in Architecture Behavioral at ps2_driver_tb.vhd line 54
+# End time: 21:31:55 on Nov 13,2025, Elapsed time: 0:00:34
+# Errors: 0, Warnings: 1

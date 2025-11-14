@@ -1,0 +1,324 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 d/home/vlsi1_4/projeto_ps2_driver/source
+T_opt
+!i145 1
+!i144 0
+!s110 1763077731
+VnH1bJfPGk32k=2>f[MPCd1
+04 13 3 work tb_ps2_driver sim 1
+=1-e83935110129-69166e63-243bf-1f9a1d
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+Z6 !s124 OEM100
+Z7 !s135 nogc
+Z8 o-quiet -auto_acc_if_foreign -work work +acc
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2025.3;82
+R3
+T_opt1
+!i145 1
+!i144 0
+Z11 !s110 1763080281
+V;994Gnn9[MGckAc?]bdk`1
+04 13 10 work ps2_driver_tb behavioral 1
+=1-e83935110129-69167859-6c37d-1fdd99
+R1
+R4
+R5
+R6
+R7
+R8
+R9
+n@_opt1
+R10
+Eps2_driver
+Z12 w1763079407
+Z13 DPx4 work 14 ps2_driver_pkg 0 22 QeJVYVC]^1oh3=7[RB:^`2
+Z14 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z15 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z16 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 43
+R3
+Z17 8ps2_driver.vhd
+Z18 Fps2_driver.vhd
+l0
+L13 1
+V966b=6lRjiQO17IiN99]f0
+!s100 iHgI5R0N>zF@;JfNDVG;40
+Z19 OL;C;2025.3;82
+33
+Z20 !s110 1763080280
+!i10b 1
+Z21 !s108 1763080280.000000
+Z22 !s90 -reportprogress|300|-2008|ps2_driver.vhd|
+Z23 !s107 ps2_driver.vhd|
+!i113 0
+Z24 o-2008
+Z25 tExplicit 1 CvgOpt 0
+Abehavioral
+R13
+R14
+R15
+R16
+Z26 DEx4 work 10 ps2_driver 0 22 966b=6lRjiQO17IiN99]f0
+!i122 43
+l52
+L26 121
+VRQe;e=YCM1>?fFm3Z>hRK2
+!s100 C2adNL=NR5T_QkgR5SeXQ0
+R19
+33
+R20
+!i10b 1
+R21
+R22
+R23
+!i113 0
+R24
+R25
+Artl
+Z27 DPx4 work 14 ps2_driver_pkg 0 22 F]lia3;4HJE>^G]0UV:U<1
+R14
+R15
+R16
+Z28 DEx4 work 10 ps2_driver 0 22 e3`;i5P@bPWibO[S_ZJja3
+!i122 29
+l38
+L20 113
+VLbf5G7cDA^S?=SD4>nV910
+!s100 :PF[03n^B73LT9Domm=im0
+R19
+32
+!s110 1763077729
+!i10b 1
+!s108 1763077729.000000
+Z29 !s90 -reportprogress|300|ps2_driver.vhd|
+R23
+!i113 0
+R25
+w1763077054
+Aps2_driver_arch
+R14
+R15
+R16
+Z30 DEx4 work 10 ps2_driver 0 22 jUcSAfadV3KloBd;n:nlQ0
+!i122 20
+l36
+L17 166
+V[CkNjldNhE8f]UdVECZ_T2
+!s100 VU9JY?aj;7I1gYFT8QVRo2
+R19
+32
+!s110 1762303567
+!i10b 1
+!s108 1762303567.000000
+R29
+R23
+!i113 0
+R25
+w1762303316
+Aarch
+R15
+R16
+DEx4 work 10 ps2_driver 0 22 XK9[MVk:7eWA6GDl?RMNJ1
+!i122 17
+l19
+L15 47
+VJIVTCO_15Hl0did9:gn`P1
+!s100 ISI`kmJkO18ojNY>0U[0n2
+R19
+32
+!s110 1762303076
+!i10b 1
+!s108 1762303076.000000
+R29
+R23
+!i113 0
+R25
+w1762303041
+Pps2_driver_pkg
+R15
+R16
+!i122 42
+Z31 w1763080083
+R3
+Z32 8ps2_driver_pkg.vhd
+Z33 Fps2_driver_pkg.vhd
+l0
+L5 10
+VQeJVYVC]^1oh3=7[RB:^`2
+!s100 n23LU]DJ9=D[K2YzGJoeY1
+R19
+33
+b1
+R20
+!i10b 1
+R21
+Z34 !s90 -reportprogress|300|-2008|ps2_driver_pkg.vhd|
+Z35 !s107 ps2_driver_pkg.vhd|
+!i113 0
+R24
+R25
+Bbody
+R13
+R15
+R16
+!i122 42
+l0
+L16 54
+V30X:Lc>L3G7[Y?]^k;GBd0
+!s100 3a5zob^RDXIoS8Ph85Ig93
+R19
+33
+R20
+!i10b 1
+R21
+R34
+R35
+!i113 0
+R24
+R25
+Eps2_driver_tb
+Z36 w1763080250
+R14
+R15
+R16
+!i122 44
+R3
+Z37 8ps2_driver_tb.vhd
+Z38 Fps2_driver_tb.vhd
+l0
+L15 1
+VHY]M7I`i719UlP9?dRAoS0
+!s100 27TG?3jFbLeg65z0IQZgM1
+R19
+33
+R11
+!i10b 1
+Z39 !s108 1763080281.000000
+Z40 !s90 -reportprogress|300|-2008|ps2_driver_tb.vhd|
+Z41 !s107 ps2_driver_tb.vhd|
+!i113 0
+R24
+R25
+Abehavioral
+R13
+R26
+R14
+R15
+R16
+DEx4 work 13 ps2_driver_tb 0 22 HY]M7I`i719UlP9?dRAoS0
+!i122 44
+l36
+L18 179
+VR2g_>bAUXO4[kQYMmaDJP2
+!s100 @0HHVKo]mIfoQGj[BPoGC1
+R19
+33
+R11
+!i10b 1
+R39
+R40
+R41
+!i113 0
+R24
+R25
+Atb_arch
+R30
+R14
+R15
+R16
+DEx4 work 13 ps2_driver_tb 0 22 Nnza2[i?<1iPELiT]GW503
+!i122 19
+l58
+L8 96
+V1;g0DOnURgSM0bo9=Xk<m3
+!s100 `43L68i0BP_N1^:Hc@SJ72
+R19
+32
+!s110 1762303379
+!i10b 1
+!s108 1762303379.000000
+Z42 !s90 -reportprogress|300|tb_ps2_driver.vhd|
+Z43 !s107 tb_ps2_driver.vhd|
+!i113 0
+R25
+Z44 Ftb_ps2_driver.vhd
+w1762303545
+Z45 8tb_ps2_driver.vhd
+Etb_ps2_driver
+Z46 w1763077697
+R14
+R15
+R16
+!i122 30
+R3
+R45
+R44
+l0
+L5 1
+VP0XE>5KcXOz`bMI]k0Pin0
+!s100 JAZ97NIk>F_aQG<g;H@AL3
+R19
+32
+Z47 !s110 1763077730
+!i10b 1
+Z48 !s108 1763077730.000000
+R42
+R43
+!i113 0
+R25
+Asim
+R27
+R28
+R14
+R15
+R16
+DEx4 work 13 tb_ps2_driver 0 22 P0XE>5KcXOz`bMI]k0Pin0
+!i122 30
+l33
+L8 125
+VdT>5`^FLbL4An5UgFogN?1
+!s100 DaL6FkHN??LSl:[SQ^?iO1
+R19
+32
+R47
+!i10b 1
+R48
+R42
+R43
+!i113 0
+R25

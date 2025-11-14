@@ -1,0 +1,4 @@
+1 14 ps2_driver_pkg 4 fast 44 /home/vlsi1_4/projeto_ps2_driver/source/work 0 80 0 0 126 0
+1 14 ps2_driver_pkg 4 body 44 /home/vlsi1_4/projeto_ps2_driver/source/work 0 80 0 0 126 0
+1 10 ps2_driver 3 rtl 44 /home/vlsi1_4/projeto_ps2_driver/source/work 1 65 0 0 227 0
+1 13 tb_ps2_driver 3 sim 44 /home/vlsi1_4/projeto_ps2_driver/source/work 1 65 0 0 171 0

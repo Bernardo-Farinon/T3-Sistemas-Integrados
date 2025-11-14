@@ -2,91 +2,100 @@ library ieee;
 use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
+use work.ps2_driver_pkg.all;
+
 entity ps2_driver is
     port (
-        clock_in   : in  std_logic;                        
-        reset_in   : in  std_logic;                        
-        clock_ps2  : in  std_logic;                        
-        data_ps2   : in  std_logic;                        
-        data_p     : out std_logic_vector(7 downto 0);     
-        data_p_en  : out std_logic                         
+        clock_in  : in  std_logic;
+        reset_in  : in  std_logic;
+        clock_ps2 : in  std_logic;
+        data_ps2  : in  std_logic;
+        data_p    : out std_logic_vector(7 downto 0);
+        data_p_en : out std_logic
     );
-end entity;
+end entity ps2_driver;
 
-architecture rtl of ps2_driver is
+architecture Behavioral of ps2_driver is
 
-    -- estados fsm
-    type state_type is (IDLE, RECEIVE_BITS, PARITY_BIT, STOP_BIT, VALID);
+    type state_type is (IDLE, RECEIVE);
+    signal state : state_type := IDLE;
 
-    signal state, next_state : state_type;
+    signal clk_ps2_sync : std_logic := '1';
+    signal clk_ps2_prev : std_logic := '1';
 
-    -- sinais internos
-    signal bit_count      : integer range 0 to 10 := 0;
-    signal shift_reg      : std_logic_vector(7 downto 0) := (others => '0');
-    signal parity_bit     : std_logic := '0';
-    signal ps2_clk_prev  : std_logic := '1';
-    signal data_ready     : std_logic := '0';
+    signal bit_count : integer range 0 to 9 := 0;
 
+    signal shift_reg  : std_logic_vector(7 downto 0) := (others => '0');
+
+    signal parity_bit : std_logic := '0';
+
+    signal data_p_reg    : std_logic_vector(7 downto 0) := (others => '0');
+    signal data_p_en_reg : std_logic := '0';
+
+begin
+
+    data_p    <= data_p_reg;
+    data_p_en <= data_p_en_reg;
+
+    process (clock_in)
+        variable parity_calc : std_logic;
     begin
+        if rising_edge(clock_in) then
 
-        -- sinc clkps2 para borda de descida
-        process(clock_in, reset_in)
-        begin
             if reset_in = '1' then
-                ps2_clk_prev <= '1';
-            elsif rising_edge(clock_in) then
-                ps2_clk_prev <= clock_ps2;
-            end if;
-        end process;
+                state         <= IDLE;
+                clk_ps2_sync  <= '1';
+                clk_ps2_prev  <= '1';
+                bit_count     <= 0;
+                shift_reg     <= (others => '0');
+                parity_bit    <= '0';
+                data_p_reg    <= (others => '0');
+                data_p_en_reg <= '0';
 
-        -- fsm principal
-        process(clock_in, reset_in)
-        begin
-            if reset_in = '1' then
-                bit_count <= 0;
-                shift_reg <= (others => '0');
-                data_ready <= '0';
-                data_p_en <= '0';
-            elsif rising_edge(clock_in) then
-                data_p_en <= '0'; -- default
-                case state is
-                when IDLE =>
-                    if ps2_clk_prev = '1' and clock_ps2 = '0' and data_ps2 = '0' then
-                        state <= RECEIVE_BITS;
-                        bit_count <= 0;
-                    end if;
+            else
+                data_p_en_reg <= '0';
 
-                when RECEIVE_BITS =>
-                    if ps2_clk_prev = '1' and clock_ps2 = '0' then
-                        shift_reg(bit_count) <= data_ps2;
-                        bit_count <= bit_count + 1;
-                        if bit_count = 7 then
-                            state <= PARITY_BIT;
-                        end if;
-                    end if;
+                clk_ps2_prev <= clk_ps2_sync;
+                clk_ps2_sync <= clock_ps2;
 
-                when PARITY_BIT =>
-                    if ps2_clk_prev = '1' and clock_ps2 = '0' then
-                        parity_bit <= data_ps2;
-                        state <= STOP_BIT;
-                    end if;
+                if (clk_ps2_prev = '1' and clk_ps2_sync = '0') then
 
-                when STOP_BIT =>
-                    if ps2_clk_prev = '1' and clock_ps2 = '0' then
-                        state <= VALID;
-                    end if;
+                    case state is
+                        when IDLE =>
+                            if data_ps2 = '0' then
+                                bit_count <= 0;
+                                state     <= RECEIVE;
+                            end if;
 
-                when VALID =>
-                    data_ready <= '1';
-                    data_p <= shift_reg;
-                    data_p_en <= '1';
-                    state <= IDLE;
-                    data_ready <= '0';
+                        when RECEIVE =>
+                            if bit_count <= 7 then
+                                shift_reg(bit_count) <= data_ps2;
+                                bit_count            <= bit_count + 1;
 
-                when others =>
-                    state <= IDLE;
-            end case;
-        end if;
+                            elsif bit_count = 8 then
+                                parity_bit <= data_ps2;
+                                bit_count  <= bit_count + 1;
+
+                            elsif bit_count = 9 then
+                                parity_calc :=
+                                    shift_reg(0) xor shift_reg(1) xor
+                                    shift_reg(2) xor shift_reg(3) xor
+                                    shift_reg(4) xor shift_reg(5) xor
+                                    shift_reg(6) xor shift_reg(7);
+
+                                if (data_ps2 = '1') and (parity_bit = not parity_calc) then
+                                    data_p_reg    <= scancode_to_ascii(shift_reg);
+                                    data_p_en_reg <= '1';  
+                                end if;
+
+                                state     <= IDLE;
+                                bit_count <= 0;
+                            end if;
+
+                    end case;
+                end if;  
+            end if;  
+        end if;  
     end process;
 
-end architecture;
+end architecture Behavioral;

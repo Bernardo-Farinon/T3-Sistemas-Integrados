@@ -1,0 +1,960 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[21:38:39.409042] Configured Lic search path (20.02-s004): 5280@paxos.inf.pucrs.br:27005@paxos.inf.pucrs.br
+
+Version: 21.12-s068_1, built Fri Mar 04 09:12:46 PST 2022
+Options: -files sintese.tcl 
+Date:    Thu Nov 13 21:38:39 2025
+Host:    paxos.inf.pucrs.br (x86_64 w/Linux 4.18.0-553.56.1.el8_10.x86_64) (14cores*28cpus*1physical cpu*Intel(R) Core(TM) i9-7940X CPU @ 3.10GHz 19712KB) (131170896KB)
+PID:     2090480
+OS:      Rocky Linux release 8.10 (Green Obsidian)
+
+
+[21:38:39.490809] Periodic Lic check successful
+[21:38:39.490819] Feature usage summary:
+[21:38:39.490819] Genus_Synthesis
+Checking out license: Genus_Synthesis
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (14 seconds elapsed).
+
+#@ Processing -files option
+@genus 1> source sintese.tcl
+#@ Begin verbose source ./sintese.tcl
+@file(sintese.tcl) 16: set_db library /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib
+
+Threads Configured:3
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 1447)
+        : Invalid value found for the attribute. Correct as per Liberty syntax.
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 1448)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 1452)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 1453)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 3054)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 3055)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 3059)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 3060)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 4661)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 4662)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 4666)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 4667)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6268)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6269)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6273)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6274)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6868)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_ground_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6869)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_provides'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6873)
+Warning : Invalid value specified. [LBR-531]
+        : Illegal value '' defined for attribute 'drc_power_pin_requires'. The attribute will be ignored. (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 6874)
+Warning : Maximum message print count reached. [MESG-11]
+        : Maximum print count of '20' reached for message 'LBR-531'.
+Warning : Missing clock pin in the sequential cell. [LBR-525]
+        : Clock pin absent in sequential cell(s) 'HS65_GS_BK1SX1' (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib, Line 482297)
+        : Sequential timing checks, such as 'setup_rising' or 'hold_rising', on flop and latch cells require a clock pin. Verify that the 'clock' attribute of the clock pin is set to 'true' or that the clock pin has a 'clocked_on' attribute.
+Warning : Missing sequential block in the sequential cell. [LBR-526]
+        : Sequential block (ff/ff_bank/latch/latch_bank) missing in cell(s) 'HS65_GS_BK1SX1'. This may cause potential problems with results of downstream tools (File /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib)
+
+  Message Summary for Library CORE65GPSVT_nom_1.00V_25C.lib:
+  **********************************************************
+  Invalid value specified. [LBR-531]: 3464
+  Missing sequential block in the sequential cell. [LBR-526]: 1
+  Missing clock pin in the sequential cell. [LBR-525]: 1
+  Missing a function attribute in the output pin definition. [LBR-518]: 2
+  An unsupported construct was detected in this library. [LBR-40]: 4369
+  **********************************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.000000, 25.000000) in library 'CORE65GPSVT_nom_1.00V_25C.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+  Setting attribute of root '/': 'library' = /soft64/design-kits/stm/65nm-cmos065/CORE65GPSVT/5.2/libs/CORE65GPSVT_nom_1.00V_25C.lib
+@file(sintese.tcl) 19: read_hdl -vhdl {source/ps2_driver_pkg.vhd}
+@file(sintese.tcl) 20: read_hdl -vhdl {source/ps2_driver.vhd}
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 21.
+        : The specified construct has no effect on synthesis. In some cases (such as 'after' clauses in signal assignments) may cause a mismatch between and simulation.
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 23.
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 24.
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 26.
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 28.
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 30.
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 32.
+Warning : Initial values are ignored for synthesis. [VHDL-639]
+        : in file 'source/ps2_driver.vhd' on line 33.
+@file(sintese.tcl) 23: elaborate ps2_driver
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'ps2_driver' from file 'source/ps2_driver.vhd'.
+Info    : Binding to architecture. [ELAB-5]
+        : Elaborating architecture 'Behavioral' for entity 'ps2_driver'.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'ps2_driver'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+--------------------------------------------------------
+| Trick             | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------------------
+| ume_constant_bmux |       0 |       0 |         0.00 | 
+--------------------------------------------------------
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: ps2_driver, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: ps2_driver, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+@file(sintese.tcl) 26: read_sdc constraints.sdc
+Warning : Unsupported SDC command option. [SDC-201] [set_input_delay]
+        : The set_input_delay command is not supported on ports which have a clock already defined 'port:ps2_driver/clock_in'.
+        : The current version does not support this SDC command option.  However, future versions may be enhanced to support this option.
+Statistics for commands executed by read_sdc:
+ "all_inputs"               - successful      2 , failed      0 (runtime  0.00)
+ "all_outputs"              - successful      2 , failed      0 (runtime  0.00)
+ "create_clock"             - successful      1 , failed      0 (runtime  0.00)
+ "get_clocks"               - successful      1 , failed      0 (runtime  0.00)
+ "get_ports"                - successful      1 , failed      0 (runtime  0.00)
+ "set_clock_uncertainty"    - successful      1 , failed      0 (runtime  0.00)
+ "set_input_delay"          - successful      1 , failed      0 (runtime  0.01)
+ "set_input_transition"     - successful      1 , failed      0 (runtime  0.00)
+ "set_load"                 - successful      1 , failed      0 (runtime  0.00)
+ "set_output_delay"         - successful      1 , failed      0 (runtime  0.00)
+read_sdc completed in 00:00:00 (hh:mm:ss)
+@file(sintese.tcl) 29: syn_gen
+##Generic Timing Info for library domain: _default_ typical gate delay: 25.0 ps std_slew: 9.2 ps std_load: 6.0 fF
+Starting mux data reorder optimization [v1.0] (stage: pre_to_gen_setup, startdef: ps2_driver, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Info    : Replacing a flip-flop with a logic constant 0. [GLO-12]
+        : The instance is 'data_p_reg_reg[7]'.
+        : To prevent this optimization, set the 'optimize_constant_0_flops' root attribute to 'false' or 'optimize_constant_0_seq' instance attribute to 'false'. You can also see the complete list of deleted sequential with command "report sequential -deleted" (on Reason "constant0").
+Info    : Deleting instances not driving any primary outputs. [GLO-34]
+        : Deleting 1 sequential instance.
+        : Optimizations such as constant propagation or redundancy removal could change the connections so a hierarchical instance does not drive any primary outputs anymore. To see the list of deleted hierarchical instances, set the 'information_level' attribute to 2 or above. If the message is truncated set the message attribute 'truncate' to false to see the complete list. To prevent this optimization, set the 'delete_unloaded_insts' root/subdesign attribute to 'false' or 'preserve' instance attribute to 'true'.
+Info    : Synthesizing. [SYNTH-1]
+        : Synthesizing 'ps2_driver' to generic gates using 'medium' effort.
+PBS_Generic-Start - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_Generic-Start' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+TNS Restructuring config: no_value at stage: generic applied.
+Info    : Partition Based Synthesis execution skipped. [PHYS-752]
+        : Design size is less than the partition size '100000' for distributed generic optimization to kick in.
+Starting mux data reorder optimization [v1.0] (stage: pre_to_gen_setup, startdef: ps2_driver, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux data reorder optimization [v1.0] (stage: post_to_gen_setup, startdef: ps2_driver, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+--------------------------------------------
+| Trick | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------
+--------------------------------------------
+Starting infer macro optimization [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed infer macro optimization (accepts: 0, rejects: 3, runtime: 0.000s)
+Starting decode mux sandwich optimization [v2.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed decode mux sandwich optimization (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting decode mux optimization [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed decode mux optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting chop wide muxes [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed chop wide muxes (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting common data mux cascade opt [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed common data mux cascade opt (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux input consolidation [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed mux input consolidation (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting priority mux optimization [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed priority mux optimization (accepts: 0, rejects: 0, runtime: 0.160s)
+Starting constant-data mux optimization [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed constant-data mux optimization (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting chain-to-tree inequality transform [v2.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed chain-to-tree inequality transform (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting reconvergence optimization [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed reconvergence optimization (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting logic restructure optimization [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed logic restructure optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting common select mux optimization [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed common select mux optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting identity transform [v3.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed identity transform (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting reduce operator chain [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed reduce operator chain (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting common data mux cascade opt [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed common data mux cascade opt (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux input consolidation [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed mux input consolidation (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting optimize datapath elements [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed optimize datapath elements (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting datapath recasting [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed datapath recasting (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip mux common data inputs [v1.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: pre_rtlopt, startdef: ps2_driver, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+--------------------------------------------------
+| Trick       | Accepts | Rejects | Runtime (ms) | 
+--------------------------------------------------
+| ume_runtime |       0 |       0 |         0.00 | 
+--------------------------------------------------
+Number of big hc bmuxes before = 0
+Number of non-ctl's : 1
+scancode_to_ascii_87_54:mux_ascii_18_14 
+SOP DEBUG : Module= ps2_driver, Cluster= ctl_sc_18_14, ctl= 1, Non-ctl= 1
+Selected impl_type 4 (factored_form (optimized)) for sop cluster ctl_sc_18_14.
+Info    : Pre-processed datapath logic. [DPOPT-6]
+        : Pre-processing optimizations applied to datapath logic in 'ps2_driver':
+          sop(1) 
+Info    : Optimizing datapath logic. [DPOPT-1]
+        : Optimizing datapath logic in 'ps2_driver'.
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_0_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+MaxCSA: Successfully built Maximal CSA Expression Expr0
+CDN_DP_region_0_0 level = 0 loads = 0 drivers = 0
+CDN_DP_region_0_0_c0 in ps2_driver: area: 296347086 ,dp = 2 mux = 3 sg = slow         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_0_0_c1 in ps2_driver: area: 251659827 ,dp = 2 mux = 2 sg = fast         worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c2 in ps2_driver: area: 251659827 ,dp = 2 mux = 2 sg = very_slow    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c3 in ps2_driver: area: 251659827 ,dp = 2 mux = 2 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c4 in ps2_driver: area: 251659827 ,dp = 2 mux = 2 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c5 in ps2_driver: area: 251659827 ,dp = 2 mux = 2 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c6 in ps2_driver: area: 251659827 ,dp = 2 mux = 2 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c7 in ps2_driver: area: 270475515 ,dp = 2 mux = 2 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+
+Best config: CDN_DP_region_0_0_c6 in ps2_driver: area: 251659827 ,dp = 2 mux = 2 sg = very_fast    worst_clk_period: -1.0000 
+    wns: 0  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  0  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 251659827.  Fastest config wns;  0
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_0_0_c6)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area        296347086          251659827          251659827          251659827          251659827          251659827          251659827          270475515  
+##>            WNS         +7583.40           +7583.40           +7583.40           +7583.40           +7583.40           +7583.40           +7583.40           +7583.40  
+##>            TNS                0                  0                  0                  0                  0                  0                  0                  0  
+##>    Num Rewrite                0                  1                  1                  1                  1                  1                  1                  1  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  0  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_0_0_c6
+##>
+##>                          Step                        Area   ( % Chg)        WNS (Change)        TNS (Change)          Runtime (s)        Comment                   
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>createMaxCarrySave              START              296347086 (      )    107381765.80 (        )             0 (        )              
+##> datapath_rewrite_one_def       START              296347086 ( +0.00)    107381765.80 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START              296347086 ( +0.00)    107381765.80 (   +0.00)             0 (       0)              
+##>                                  END              272827476 ( -7.94)    107381765.80 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START              272827476 ( +0.00)    107381765.80 (   +0.00)             0 (       0)              
+##>                                  END              272827476 ( +0.00)    107381765.80 (   +0.00)             0 (       0)           0  
+##>  rewrite                       START              272827476 ( +0.00)    107381765.80 (   +0.00)             0 (       0)              (a,csaa) dissolve_1bit_const_2x1mux_from --> dissolve_1bit_const_2x1mux_to
+##>                                  END              265771593 ( -2.59)    107381765.80 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START              265771593 ( +0.00)    107381765.80 (   +0.00)             0 (       0)              
+##>                                  END              263419632 ( -0.88)    107381765.80 (   +0.00)             0 (       0)           0  
+##>                                  END              263419632 (-11.11)    107381765.80 (   +0.00)             0 (       0)           0  
+##> dpopt_share_one_def            START              263419632 ( +0.00)    107381765.80 (   +0.00)             0 (       0)              
+##>                                  END              263419632 ( +0.00)    107381765.80 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START              263419632 ( +0.00)    214748364.70 (+107366598.90)             0 (       0)              
+##>                                  END              265771593 ( +0.89)    214748364.70 (   +0.00)             0 (       0)           0  
+##>                                  END              265771593 (-10.32)    214748364.70 (+107366598.90)             0 (       0)           0  
+##>canonicalize_by_names           START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_csa_one_  START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>datapath_csa_factoring_one_gde  START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>dpopt_share_one_def             START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>datapath_rewrite_post_share     START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>dp_combine_const_mult_with_com  START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>dp_operator_level_decompositio  START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>selective_flatten_dp_config     START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>createMaxCarrySave              START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##> datapath_rewrite_one_def       START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>  fast_cse_elim                 START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>  fast_cse_elim                 START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##> dpopt_share_one_def            START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##> csa_opto                       START              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>                                  END              265771593 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>context_based_simplify          START              256363749 ( -3.54)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              251659827 ( -1.83)    214748364.70 (   +0.00)             0 (       0)           0  
+##>group_csa_final_adder_dp        START              251659827 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              251659827 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>dpopt_flatten_critical_muxes_i  START              251659827 ( +0.00)    214748364.70 (   +0.00)             0 (       0)              
+##>                                  END              251659827 ( +0.00)    214748364.70 (   +0.00)             0 (       0)           0  
+##>create_score                    START              251659827 ( +0.00)     7583.40 (-214740781.30)             0 (       0)              
+##>                                  END              251659827 ( +0.00)     7583.40 (   +0.00)             0 (       0)           0  
+##>+------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_0_0_c6
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 6 for module 'CDN_DP_region_0_0'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(1), factoring(0), sharing(0), cmultcse(0), downsizing(0), speculation(0)
+Info    : Done optimizing datapath logic. [DPOPT-2]
+        : Done optimizing datapath logic in 'ps2_driver'.
+Number of big hc bmuxes after = 0
+Starting logic reduction [v1.0] (stage: post_rtlopt, startdef: ps2_driver, recur: true)
+Completed logic reduction (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux data reorder optimization [v1.0] (stage: post_rtlopt, startdef: ps2_driver, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux speculation [v1.0] (stage: post_muxopt, startdef: ps2_driver, recur: true)
+Starting speculation optimization
+Completed speculation optimization (accepts:0)
+Completed mux speculation (accepts: 0, rejects: 0, runtime: 0.009s)
+==================================
+Stage : to_generic 
+==================================
+  =================
+   Message Summary
+  =================
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+|    Id     |  Sev   |Count |                                                        Message Text                                                          |
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+| CDFG-769  |Info    |    1 |Identified sum-of-products logic to be optimized during syn_generic.                                                          |
+| CWD-19    |Info    |   21 |An implementation was inferred.                                                                                               |
+| DPOPT-1   |Info    |    1 |Optimizing datapath logic.                                                                                                    |
+| DPOPT-2   |Info    |    1 |Done optimizing datapath logic.                                                                                               |
+| DPOPT-3   |Info    |    1 |Implementing datapath configurations.                                                                                         |
+| DPOPT-4   |Info    |    1 |Done implementing datapath configurations.                                                                                    |
+| DPOPT-6   |Info    |    1 |Pre-processed datapath logic.                                                                                                 |
+| DPOPT-10  |Info    |    2 |Optimized a mux chain.                                                                                                        |
+| ELAB-1    |Info    |    1 |Elaborating Design.                                                                                                           |
+| ELAB-3    |Info    |    1 |Done Elaborating Design.                                                                                                      |
+| ELAB-5    |Info    |    1 |Binding to architecture.                                                                                                      |
+| GB-6      |Info    |    2 |A datapath component has been ungrouped.                                                                                      |
+| GLO-12    |Info    |    1 |Replacing a flip-flop with a logic constant 0.                                                                                |
+|           |        |      |To prevent this optimization, set the 'optimize_constant_0_flops' root attribute to 'false' or 'optimize_constant_0_seq'      |
+|           |        |      | instance attribute to 'false'. You can also see the complete list of deleted sequential with command 'report sequential      |
+|           |        |      | -deleted' (on Reason 'constant0').                                                                                           |
+| GLO-34    |Info    |    1 |Deleting instances not driving any primary outputs.                                                                           |
+|           |        |      |Optimizations such as constant propagation or redundancy removal could change the connections so a hierarchical instance does |
+|           |        |      | not drive any primary outputs anymore. To see the list of deleted hierarchical instances, set the 'information_level'        |
+|           |        |      | attribute to 2 or above. If the message is truncated set the message attribute 'truncate' to false to see the complete list. |
+|           |        |      | To prevent this optimization, set the 'delete_unloaded_insts' root/subdesign attribute to 'false' or 'preserve' instance     |
+|           |        |      | attribute to 'true'.                                                                                                         |
+| LBR-40    |Info    | 4369 |An unsupported construct was detected in this library.                                                                        |
+|           |        |      |Check to see if this construct is really needed for synthesis. Many liberty constructs are not actually required.             |
+| LBR-41    |Info    |    2 |An output library pin lacks a function attribute.                                                                             |
+|           |        |      |If the remainder of this library cell's semantic checks are successful, it will be considered as a timing-model               |
+|           |        |      | (because one of its outputs does not have a valid function.                                                                  |
+| LBR-162   |Info    |  217 |Both 'pos_unate' and 'neg_unate' timing_sense arcs have been processed.                                                       |
+|           |        |      |Setting the 'timing_sense' to non_unate.                                                                                      |
+| LBR-412   |Info    |    1 |Created nominal operating condition.                                                                                          |
+|           |        |      |The nominal operating condition is represented, either by the nominal PVT values specified in the library source              |
+|           |        |      | (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).                  |
+| LBR-518   |Info    |    2 |Missing a function attribute in the output pin definition.                                                                    |
+| LBR-525   |Warning |    1 |Missing clock pin in the sequential cell.                                                                                     |
+|           |        |      |Sequential timing checks, such as 'setup_rising' or 'hold_rising', on flop and latch cells require a clock pin. Verify that   |
+|           |        |      | the 'clock' attribute of the clock pin is set to 'true' or that the clock pin has a 'clocked_on' attribute.                  |
+| LBR-526   |Warning |    1 |Missing sequential block in the sequential cell.                                                                              |
+| LBR-531   |Warning | 3464 |Invalid value specified.                                                                                                      |
+|           |        |      |Invalid value found for the attribute. Correct as per Liberty syntax.                                                         |
+| PHYS-752  |Info    |    1 |Partition Based Synthesis execution skipped.                                                                                  |
+| RTLOPT-40 |Info    |    7 |Transformed datapath macro.                                                                                                   |
+| SDC-201   |Warning |    1 |Unsupported SDC command option.                                                                                               |
+|           |        |      |The current version does not support this SDC command option.  However, future versions may be enhanced to support this       |
+|           |        |      | option.                                                                                                                      |
+| SYNTH-1   |Info    |    1 |Synthesizing.                                                                                                                 |
+| TIM-1000  |Info    |    1 |Multimode clock gating check is disabled.                                                                                     |
+| VHDL-639  |Warning |    8 |Initial values are ignored for synthesis.                                                                                     |
+|           |        |      |The specified construct has no effect on synthesis. In some cases (such as 'after' clauses in signal assignments)             |
+|           |        |      | may cause a mismatch between and simulation.                                                                                 |
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+Mapper: Libraries have:
+	domain _default_: 625 combo usable cells and 160 sequential usable cells
+Multi-threaded constant propagation [1|0] ...
+Multi-threaded Virtual Mapping    (8 threads per ST process, 8 of 28 CPUs usable)
+==================================
+Stage : first_condense 
+==================================
+  =================
+   Message Summary
+  =================
+---------------------------------------------------------------
+|  Id  |Sev  |Count |              Message Text               |
+---------------------------------------------------------------
+| GB-6 |Info |    2 |A datapath component has been ungrouped. |
+---------------------------------------------------------------
+ 
+Global mapping target info
+==========================
+Cost Group 'clock_in' target slack:   233 ps
+Target path end-point (Port: ps2_driver/data_p[0])
+
+
+State Retention Synthesis Status
+================================
+
+Category                        Flops   Percentage
+--------------------------------------------------
+Total instances                    24        100.0
+Excluded from State Retention      24        100.0
+    - Will not convert             24        100.0
+      - Preserved                   0          0.0
+      - Power intent excluded      24        100.0
+    - Could not convert             0          0.0
+      - Scan type                   0          0.0
+      - No suitable cell            0          0.0
+State Retention instances           0          0.0
+--------------------------------------------------
+
+PBS_Generic_Opt-Post - Elapsed_Time 3, CPU_Time 2.844309000000001
+stamp 'PBS_Generic_Opt-Post' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) | 100.0(100.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_Generic-Postgen HBO Optimizations - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_Generic-Postgen HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) | 100.0(100.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+##>=================== Cadence Confidential (Generic-Logical) ===================
+##>=================== Cadence Confidential (Generic-Logical) ===================
+##>Main Thread Summary:
+##>----------------------------------------------------------------------------------------
+##>STEP                           Elapsed       WNS       TNS     Insts      Area    Memory
+##>----------------------------------------------------------------------------------------
+##>G:Initial                            0         -         -       228      2723       458
+##>G:Setup                              0         -         -         -         -         -
+##>G:Launch ST                          0         -         -         -         -         -
+##>G:Design Partition                   0         -         -         -         -         -
+##>G:Create Partition Netlists          0         -         -         -         -         -
+##>G:Init Power                         0         -         -         -         -         -
+##>G:Budgeting                          0         -         -         -         -         -
+##>G:Derenv-DB                          0         -         -         -         -         -
+##>G:Debug Outputs                      0         -         -         -         -         -
+##>G:ST loading                         0         -         -         -         -         -
+##>G:Distributed                        0         -         -         -         -         -
+##>G:Timer                              0         -         -         -         -         -
+##>G:Assembly                           0         -         -         -         -         -
+##>G:DFT                                0         -         -         -         -         -
+##>G:Const Prop                         0         -         -       275      1568       458
+##>G:Misc                               3
+##>----------------------------------------------------------------------------------------
+##>Total Elapsed                        3
+##>========================================================================================
+Info    : Done synthesizing. [SYNTH-2]
+        : Done synthesizing 'ps2_driver' to generic gates.
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   syn_gen
+@file(sintese.tcl) 32: syn_map
+##Generic Timing Info for library domain: _default_ typical gate delay: 25.0 ps std_slew: 9.2 ps std_load: 6.0 fF
+Info    : Mapping. [SYNTH-4]
+        : Mapping 'ps2_driver' using 'high' effort.
+Mapper: Libraries have:
+	domain _default_: 625 combo usable cells and 160 sequential usable cells
+Configuring mapper costing (none)
+TNS Restructuring config: no_value at stage: map applied.
+PBS_TechMap-Start - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_TechMap-Start' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) | 100.0(100.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_TechMap-Premap HBO Optimizations - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_TechMap-Premap HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) | 100.0(100.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Info    : Partition Based Synthesis execution skipped. [PHYS-752]
+        : Design size is less than the partition size '100000' for distributed mapping optimization to kick in.
+Mapper: Libraries have:
+	domain _default_: 625 combo usable cells and 160 sequential usable cells
+Multi-threaded Virtual Mapping    (8 threads, 8 of 28 CPUs usable)
+ 
+Global mapping target info
+==========================
+Cost Group 'clock_in' target slack:   233 ps
+Target path end-point (Port: ps2_driver/data_p[0])
+
+Multi-threaded Virtual Mapping    (8 threads, 8 of 28 CPUs usable)
+Multi-threaded Technology Mapping (8 threads, 8 of 28 CPUs usable)
+ 
+Global mapping status
+=====================
+                                   Group   
+                                  Tot Wrst 
+                           Total  Weighted 
+Operation                   Area   Slacks  
+ global_map                  655        0 
+
+    Cost Group            Target    Slack    Diff.  Constr.
+-----------------------------------------------------------
+      clock_in               233     7459             10000 
+
+ 
+Global incremental target info
+==============================
+Cost Group 'clock_in' target slack:   155 ps
+Target path end-point (Port: ps2_driver/data_p[0])
+
+==================================
+Stage : global_incr_map 
+==================================
+  =================
+   Message Summary
+  =================
+-----------------------------------------------------------------------
+|    Id    |Sev  |Count |                Message Text                 |
+-----------------------------------------------------------------------
+| PHYS-752 |Info |    1 |Partition Based Synthesis execution skipped. |
+| SYNTH-2  |Info |    1 |Done synthesizing.                           |
+| SYNTH-4  |Info |    1 |Mapping.                                     |
+-----------------------------------------------------------------------
+ 
+Global incremental optimization status
+======================================
+                                   Group   
+                                  Tot Wrst 
+                           Total  Weighted 
+Operation                   Area   Slacks  
+ global_incr                 646        0 
+
+    Cost Group            Target    Slack    Diff.  Constr.
+-----------------------------------------------------------
+      clock_in               155     7392             10000 
+
+
+State Retention Synthesis Status
+================================
+
+Category                        Flops   Percentage
+--------------------------------------------------
+Total instances                    24        100.0
+Excluded from State Retention      24        100.0
+    - Will not convert             24        100.0
+      - Preserved                   0          0.0
+      - Power intent excluded      24        100.0
+    - Could not convert             0          0.0
+      - Scan type                   0          0.0
+      - No suitable cell            0          0.0
+State Retention instances           0          0.0
+--------------------------------------------------
+
+INFO: skipping constant propagation
+PBS_Techmap-Global Mapping - Elapsed_Time 1, CPU_Time 0.4465109999999992
+stamp 'PBS_Techmap-Global Mapping' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) |  86.4( 75.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:15(00:00:17) |  00:00:00(00:00:01) |  13.6( 25.0) |   21:39:00 (Nov13) |  458.0 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Warning : Command 'commit_power_intent' cannot proceed as there is no power intent loaded. [CPI-506]
+        : Command 'commit_power_intent' requires a valid power_intent to be loaded.
+Info    : Wrote formal verification information. [CFM-5]
+        : Wrote 'fv/ps2_driver/fv_map.fv.json' for netlist 'fv/ps2_driver/fv_map.v.gz'.
+Info    : Wrote dofile. [CFM-1]
+        : Dofile is 'fv/ps2_driver/rtl_to_fv_map.do'.
+        : Alias mapping flow is enabled.
+PBS_TechMap-Datapath Postmap Operations - Elapsed_Time 1, CPU_Time 1.0
+stamp 'PBS_TechMap-Datapath Postmap Operations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) |  66.3( 60.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:15(00:00:17) |  00:00:00(00:00:01) |  10.4( 20.0) |   21:39:00 (Nov13) |  458.0 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:01(00:00:01) |  23.3( 20.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_TechMap-Postmap HBO Optimizations - Elapsed_Time 0, CPU_Time -0.0009419999999984441
+stamp 'PBS_TechMap-Postmap HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) |  66.3( 60.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:15(00:00:17) |  00:00:00(00:00:01) |  10.4( 20.0) |   21:39:00 (Nov13) |  458.0 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:01(00:00:01) |  23.3( 20.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |  -0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+ Doing ConstProp on design:ps2_driver ... 
+
+IOPT-REDREM: Performing redundancy removal: Detected 0 redundant wires. CPU time 0.007 seconds.
+
+Time taken by ConstProp Step: 00:00:00
+PBS_TechMap-Postmap Clock Gating - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_TechMap-Postmap Clock Gating' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) |  66.3( 60.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:15(00:00:17) |  00:00:00(00:00:01) |  10.4( 20.0) |   21:39:00 (Nov13) |  458.0 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:01(00:00:01) |  23.3( 20.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |  -0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap Clock Gating
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+-------------------------------------------------------------------------------
+ hi_fo_buf                   646        0         0         0        0        0
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+       hi_fo_buf         0  (        0 /        0 )  0.00
+
+ 
+Incremental optimization status
+===============================
+                                   Group   
+                                  Tot Wrst     Total - - - - DRC Totals - - - -
+                           Total  Weighted      Neg      Max       Max     Max  
+Operation                   Area   Slacks      Slack    Trans      Cap   Fanout 
+ init_delay                  646        0         0         0        0        0
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+       crit_upsz         0  (        0 /        0 )  0.00
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+          plc_st         0  (        0 /        0 )  0.00
+    plc_st_fence         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+      plc_laf_st         0  (        0 /        0 )  0.00
+ plc_laf_st_fence         0  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+            fopt         0  (        0 /        0 )  0.00
+   plc_laf_lo_st         0  (        0 /        0 )  0.00
+       plc_lo_st         0  (        0 /        0 )  0.00
+        mb_split         0  (        0 /        0 )  0.00
+
+ 
+Local TNS optimization status
+=============================
+                                   Group   
+                                  Tot Wrst     Total - - - - DRC Totals - - - -
+                           Total  Weighted      Neg      Max       Max     Max  
+Operation                   Area   Slacks      Slack    Trans      Cap   Fanout 
+ init_tns                    646        0         0         0        0        0
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+   plc_laf_lo_st         0  (        0 /        0 )  0.00
+       plc_lo_st         0  (        0 /        0 )  0.00
+            fopt         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+        setup_dn         0  (        0 /        0 )  0.00
+        mb_split         0  (        0 /        0 )  0.00
+
+PBS_TechMap-Postmap Cleanup - Elapsed_Time 0, CPU_Time -0.0009370000000004097
+stamp 'PBS_TechMap-Postmap Cleanup' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) |  66.3( 60.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:15(00:00:17) |  00:00:00(00:00:01) |  10.4( 20.0) |   21:39:00 (Nov13) |  458.0 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:01(00:00:01) |  23.3( 20.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |  -0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap Clock Gating
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |  -0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap Cleanup
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_Techmap-Post_MBCI - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_Techmap-Post_MBCI' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:12(00:00:13) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:56 (Nov13) |  458.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:02(00:00:03) |  66.3( 60.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:14(00:00:16) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:38:59 (Nov13) |  458.0 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:15(00:00:17) |  00:00:00(00:00:01) |  10.4( 20.0) |   21:39:00 (Nov13) |  458.0 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:01(00:00:01) |  23.3( 20.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |  -0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap Clock Gating
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |  -0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_TechMap-Postmap Cleanup
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:18) |  00:00:00(00:00:00) |   0.0(  0.0) |   21:39:01 (Nov13) |  753.8 MB | PBS_Techmap-Post_MBCI
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+##>=================== Cadence Confidential (Mapping-Logical) ===================
+##>Main Thread Summary:
+##>----------------------------------------------------------------------------------------
+##>STEP                           Elapsed       WNS       TNS     Insts      Area    Memory
+##>----------------------------------------------------------------------------------------
+##>M:Initial                            0         -         -       275      1568       458
+##>M:Pre Cleanup                        0         -         -       275      1568       458
+##>M:Setup                              0         -         -         -         -         -
+##>M:Launch ST                          0         -         -         -         -         -
+##>M:Design Partition                   0         -         -         -         -         -
+##>M:Create Partition Netlists          0         -         -         -         -         -
+##>M:Init Power                         0         -         -         -         -         -
+##>M:Budgeting                          0         -         -         -         -         -
+##>M:Derenv-DB                          0         -         -         -         -         -
+##>M:Debug Outputs                      0         -         -         -         -         -
+##>M:ST loading                         0         -         -         -         -         -
+##>M:Distributed                        0         -         -         -         -         -
+##>M:Timer                              0         -         -         -         -         -
+##>M:Assembly                           0         -         -         -         -         -
+##>M:DFT                                0         -         -         -         -         -
+##>M:DP Operations                      1         -         -       187       645       753
+##>M:Const Prop                         0      7391         0       187       645       753
+##>M:Cleanup                            0      7391         0       187       645       753
+##>M:MBCI                               0         -         -       187       645       753
+##>M:Const Gate Removal                 0         -         -         -         -         -
+##>M:Misc                               1
+##>----------------------------------------------------------------------------------------
+##>Total Elapsed                        2
+##>========================================================================================
+Info    : Done mapping. [SYNTH-5]
+        : Done mapping 'ps2_driver'.
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   syn_map
+@file(sintese.tcl) 35: report_timing > reports/timing.rpt
+@file(sintese.tcl) 36: report_area   > reports/area.rpt
+@file(sintese.tcl) 37: report_power  > reports/power.rpt
+Info    : Joules engine is used. [RPT-16]
+        : Joules engine is being used for the command report_power.
+Info   : ACTP-0001 [ACTPInfo] Activity propagation started for stim#0 netlist
+       : ps2_driver
+Info   : ACTP-0009 [ACTPInfo] Activity Propagation Progress Report :   0%   1%   2%   3%   4%   5%   6%   7%   8%   9%  10%  11%  12%  13%  14%  15%  16%  17%  18%  19%  20%  21%  22%  23%  24%  25%  26%  27%  28%  29%  30%  31%  32%  33%  34%  35%  36%  37%  38%  39%  40%  41%  42%  43%  44%  45%  46%  47%  48%  49%  50%  51%  52%  53%  54%  55%  56%  57%  58%  59%  60%  61%  62%  63%  64%  65%  66%  67%  68%  69%  70%  71%  72%  73%  74%  75%  76%  77%  78%  79%  80%  81%  82%  83%  84%  85%  86%  87%  88%  89%  90%  91%  92%  93%  94%  95%  96%  97%  98%  99% 100%
+Info   : ACTP-0001 Activity propagation ended for stim#0
+Info   : PWRA-0001 [PwrInfo] compute_power effective options 
+       : -mode : vectorless
+       : -skip_propagation : 1
+       : -frequency_scaling_factor : 1.0
+       : -use_clock_freq : stim
+       : -stim :/stim#0
+       : -fromGenus : 1
+Info   : ACTP-0001 Timing initialization started
+Info   : ACTP-0001 Timing initialization ended
+Info   : PWRA-0002 [PwrInfo] Skipping activity propagation due to -skip_ap
+       : option....
+Warning: PWRA-0302 [PwrWarn] Frequency scaling is not applicable for vectorless
+       : flow. Ignoring frequency scaling.
+Warning: PWRA-0304 [PwrWarn] -stim option is not applicable with vectorless mode
+       : of power analysis, ignored this option.
+Info   : PWRA-0002 Started 'vectorless' power computation.
+Info   : PWRA-0009 [PwrInfo] Power Computation Progress Report :   0%   1%   2%   3%   4%   5%   6%   7%   8%   9%  10%  11%  12%  13%  14%  15%  16%  17%  18%  19%  20%  21%  22%  23%  24%  25%  26%  27%  28%  29%  30%  31%  32%  33%  34%  35%  36%  37%  38%  39%  40%  41%  42%  43%  44%  45%  46%  47%  48%  49%  50%  51%  52%  53%  54%  55%  56%  57%  58%  59%  60%  61%  62%  63%  64%  65%  66%  67%  68%  69%  70%  71%  72%  73%  74%  75%  76%  77%  78%  79%  80%  81%  82%  83%  84%  85%  86%  87%  88%  89%  90%  91%  92%  93%  94%  95%  96%  97%  98%  99% 100%
+Info   : PWRA-0002 Finished power computation.
+Info   : PWRA-0007 [PwrInfo] Completed successfully.
+       : Info=6, Warn=2, Error=0, Fatal=0
+Output file: reports/power.rpt
+@file(sintese.tcl) 40: write_hdl > netlist/ps2_driver_mapped.v
+@file(sintese.tcl) 43: write_db ps2_driver.db
+Finished exporting design database to file 'ps2_driver.db' for 'ps2_driver' (command execution time mm:ss cpu = 00:00, real = 00:00).
+@file(sintese.tcl) 47: exit
+
+Lic Summary:
+[21:39:02.226330] Cdslmd servers: paxos
+[21:39:02.226337] Feature usage summary:
+[21:39:02.226338] Genus_Synthesis
+
+Normal exit.
